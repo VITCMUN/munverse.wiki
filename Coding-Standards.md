@@ -12,7 +12,7 @@ Yes, it may sound weird to some, but javascript can written without semicolons. 
 
 | **Wrong** | **Right** |
 | --- | --- |
-| `var i = 0` <br> `var numUsers = 0` <br> `var NumUsers = 0` | `var num\_users = 0` |
+| `var i = 0` <br> `var numUsers = 0` <br> `var NumUsers = 0` | `var num_users = 0` |
  
 ### Exporting modules
 
@@ -37,7 +37,7 @@ Sending status with HTTP requests is necessary.
 
 | **Wrong**  | **Right** |
 | --- | --- |
-|`res.status(200).send("OK")`|`res.send("OK")`
+|`res.send("OK")`|`res.status(200).send("OK")`|
 
 ## HTML
 
@@ -56,7 +56,7 @@ Sending status with HTTP requests is necessary.
 
 	| **Wrong** | **Right** |
 	| --- | --- |
-	|`<section class="hello"></section>`|`<SECTION></SECTION>`|
+	|`<SECTION></SECTION>`|`<section class="hello"></section>`|
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **DO NOT** use uppercase for any element names.
 
@@ -74,7 +74,7 @@ Sending status with HTTP requests is necessary.
 
 	| **Wrong** | **Right** |
 	| --- | --- |
-	|`<div id="parent">`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<div id="child">`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`</div>` <br> `</div>`|`<div id="parent"><div id="child"></div></div>`|
+	|`<div id="parent"><div id="child"></div></div>`|`<div id="parent">`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<div id="child">`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`</div>` <br> `</div>`|
 
 
 

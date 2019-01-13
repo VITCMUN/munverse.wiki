@@ -1,1 +1,1 @@
-Welcome to the munverse wiki!
+# MUNverse

@@ -1,15 +1,15 @@
 Here's how our data is modeled!
 
-## User: 
+## User
 - Enum user_type - [Delegate, EB, Admin]
 - String username
 - String password
 - String profile_picture_path
 
-## Council:
+## Council
 - String council_name
 - String council_banner_path
 
-## Event:
+## Event
 - String event_name
 - String event_logo_path

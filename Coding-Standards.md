@@ -4,11 +4,11 @@ Refer to this document and follow these standards while coding.
 
 ### No semicolons
 
-Yes, it may sound weird to some, but js can run without semicolons. For maintaining consistency, semicolons should **not** be used (both server side and client side).
+Yes, it may sound weird to some, but javascript can written without semicolons. For maintaining consistency, semicolons should **not** be used (both server side and client side).
 
 ### Variable naming
 
-DO NOT use variable names like a, b, or xyz. Use suggestive variable names so that other developers can also understand your code. Also, use snake\_casing instead of camelCasing or PascalCasing.
+**Do not** use variable names like a, b, or xyz. Use suggestive variable names so that other developers can also understand your code. Also, use snake\_casing instead of camelCasing or PascalCasing.
 
 | **Wrong** | **Right** |
 | --- | --- |
@@ -16,7 +16,7 @@ DO NOT use variable names like a, b, or xyz. Use suggestive variable names so th
  
 ### Exporting modules
 
-For exporting functions, export them as you create them. This eliminates the possibility of _forgetting to export_ a functionality.
+For exporting functions, export them as you create them. Avoid using `module.exports` wherever possible. This eliminates the possibility of _forgetting to export_ a functionality.
 
 | **Wrong** | **Right** |
 | ----------|-----------|

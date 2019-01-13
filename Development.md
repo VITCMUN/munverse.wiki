@@ -35,9 +35,12 @@ src/
 ## Test Driven Development
 
 This project follows the TDD approach; that means test cases are written first and then functionality is coded so that you pass all the tests. Before pushing any code, make sure to run the tests locally once. We use CircleCI to test all your code again once you make a pull request! <br>
+
 All test cases must be written in Mocha/Chai. <br>
+
 CircleCI configuration can be found in `config.yml` under `.circleci` directory.
 
 ## Making a PR
+Fork this repository first and then make local changes. Test that change and push it to your own repo. Create a pull request now. 
 
 Whenever you make a pull request, it is moved into a Docker image and the test cases are run. Then, a member of our team reviews your code and decides if it is eligible for merging. You will get change requests if certain things don't look good. A PR with no message will be rejected straightaway. If everything passes, your code will be merged with the master branch! :tada: 

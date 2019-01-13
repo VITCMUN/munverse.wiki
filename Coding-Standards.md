@@ -1,5 +1,3 @@
-# Coding Standards
-
 Refer to this document and follow these standards while coding.
 
 ## JavaScript

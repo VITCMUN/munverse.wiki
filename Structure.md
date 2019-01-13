@@ -1,4 +1,3 @@
-# Project Structure
 The project looks like this:
 ```
 .

@@ -27,7 +27,7 @@ This project follows the TDD approach; that means test cases are written first a
 CircleCI's configuration can be found in `config.yml` under `.circleci` directory.
 
 # File naming convention
-All file names should be in small letters and should encapsulate the path details. For example, all files in the `routes` directories will be named as `*.routes.js`; like `auth.route.js`. Directories won't follow this convention and will be named normally. However, file names within subdirectories will follow naming hierarchy.
+All file names should be in small letters with snake_casing and should encapsulate the path details. For example, all files in the `routes` directories will be named as `*.routes.js`; like `auth.route.js`. Directories won't follow this convention and will be named normally. However, file names within subdirectories will follow a naming hierarchy.
 
 For example,
 ```

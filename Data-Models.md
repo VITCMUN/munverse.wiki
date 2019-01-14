@@ -13,3 +13,10 @@ Here's how our data is modeled!
 ## Event
 - String event_name
 - String event_logo_path
+
+## Message
+- User sender
+- User receiver
+- TimeStamp timestamp
+- Bool ViaEB?
+- String content

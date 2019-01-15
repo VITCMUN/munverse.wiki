@@ -19,7 +19,7 @@
 	|----|----|
 	 Normal Text| **#FFFFFF (white)**
 	 Button Text| **#000000 (black)**
-	 Link Text (active)| **#FFFF00 (yellow)**
+	 Link Text (active)| **#FCCC00 (yellow)**
 	 Link Text (visited)|**#FFFFFF(white)**
 
 ## Images

@@ -49,6 +49,16 @@ Developers need to **mandatorily** log events while programming the system. All 
 * Example of an error - say some function fails to execute. Ideally, all `.catch(error)` must be logged as error.
 * Example of an info - say some user logs in, so that is an information. 
 
+The logger utility is located at `/utils/logger.js`. <br>
+Sample code snippet:
+```js
+// include
+const logger = require('./utils/logger')
+// log
+logger.info('This is an informational log')
+logger.error('Error reported')
+```
+
 ## Making a PR
 Fork this repository first and then make local changes. Test that change and push it to your own repo. Create a pull request now. 
 

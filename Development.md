@@ -38,9 +38,16 @@ src/
 
 This project follows the TDD approach; that means test cases are written first and then functionality is coded so that you pass all the tests. Before pushing any code, make sure to run the tests locally once. We use CircleCI to test all your code again once you make a pull request! <br>
 
-All test cases must be written in Mocha/Chai. <br>
+All test cases must be written in Mocha/Chai. Don't forget to include `process.env.NODE_ENV = 'test'` at the beginning of every test file. It enforces the test environment and takes care of a few things that needs to be taken care of for this particular environment.
 
 CircleCI configuration can be found in `config.yml` under `.circleci` directory.
+
+## Logger
+Logging is an important functionality for tracking bugs and errors across the system. We are using the [Winston](https://github.com/winstonjs/winston) logger for maintaining two streams of logs - STDOUT and an error file. The error file's path can be changed from the config file. 
+
+Developers need to **mandatorily** log events while programming the system. All errors must be logged using `logger.eror` and all informational events must be logged using `logger.info`. 
+* Example of an error - say some function fails to execute. Ideally, all `.catch(error)` must be logged as error.
+* Example of an info - say some user logs in, so that is an information. 
 
 ## Making a PR
 Fork this repository first and then make local changes. Test that change and push it to your own repo. Create a pull request now. 

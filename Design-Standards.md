@@ -24,8 +24,8 @@
 
 ## Images
 - Images should be included as classes of elements and `<img>` tag should not be used.
-- Country icons should **44px**.
-- Any icons on the top area of screen should be **137px**.
+- Country icons should **44mm**.
+- Any icons on the top area of screen should be **137mm**.
 
 ## Others
 - Buttons should have a width to height ration of **144:40** (preferable 144px width by 40 px height).

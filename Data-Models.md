@@ -1,7 +1,7 @@
 Here's how our data is modeled!
 
 ## User
-- Enum user_type - [Delegate, EB, Admin]
+- Integer user_type - [0-Delegate, 1-EB, 2-Admin]
 - String username
 - String password
 - String profile_picture_path

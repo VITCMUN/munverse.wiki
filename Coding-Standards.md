@@ -91,9 +91,9 @@ Sending status with HTTP requests is necessary.
 
 - There should be no embedded JavaScript or CSS code in HTML and that should be separately imported. The imports should be mentioned in the \&lt;head\&gt;\&lt;/head\&gt; tag. JavaScript and CSS includes should be separated from each other within the heading tag. Moreover, the online and local JavaScript and local includes should be separated from each other. Proper comments are necessary to know what&#39;s what.
 
-	| **Right**  | **Wrong** |
+	| **Wrong**  | **Right** |
 	| --- | --- |
-	| [correct-includes](https://notepad.pw/correct-includes) | [wrong-includes](https://notepad.pw/share/dx7133gt) |
+	| [wrong-includes](https://notepad.pw/share/dx7133gt) | [correct-includes](https://notepad.pw/correct-includes) |
 
 - Comments
 

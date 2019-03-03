@@ -23,7 +23,6 @@
 	 Link Text (visited)|**#FFFFFF(white)**
 
 ## Images
-- Images should be included as classes of elements and `<img>` tag should not be used.
 - Country icons should **44mm**.
 - Any icons on the top area of screen should be **137mm**.
 

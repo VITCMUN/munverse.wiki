@@ -25,7 +25,7 @@ munverse/
 Each directory serves a unique purpose. They follow the general MVC convention. The `test` directory is bifurcated into `api` and `unit`. The former holds all the tests which tests endpoints, as a result of which the server needs to be started (this is managed by the testing script only). The latter contains unit testing of functionalities which can be done offline. `views` contain all the ejs templates and `partials` contain the reusable parts of the templates. `media` contains image assets and is in `.gitignore`.
 
 ## File Naming Convention
-All file names should be in small letters with snake_casing and should encapsulate the path details. Note that, if the directory name is a plural word, the filename should contain the singular version of it. For example, all files in the `routes` directories will be named as `*.routes.js`; like `auth.route.js`. Directories won't follow this convention and will be named normally. However, file names within subdirectories will follow a naming hierarchy.
+All file names should be in small letters with snake_casing and should encapsulate the path details. Note that, if the directory name is a plural word, the filename should contain the singular version of it. For example, all files in the `routes` directories will be named as `*.route.js`; like `auth.route.js`. Directories won't follow this convention and will be named normally. However, file names within subdirectories will follow a naming hierarchy.
 
 For example,
 ```

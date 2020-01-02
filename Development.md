@@ -4,11 +4,15 @@ Here's an outlook of the project:
 munverse/
 ├── .circleci/
 ├── controllers/
+├── db/
+│   └── docker-entrypoint-initdb.d/
 ├── middlewares/
 ├── media/
 ├── models/
 ├── public/
+├── renderer/
 ├── routes/
+├── scripts/
 ├── test/
 │   ├── api/
 │   │   ├── admin/

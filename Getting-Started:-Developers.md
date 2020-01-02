@@ -13,7 +13,6 @@ NODE_ENV=development
 
 MONGO_USERNAME=root
 MONGO_PASSWORD=password
-MONGO_PORT=27017
 MONGO_DB=munverse
 
 MONGO_EXPRESS_USERNAME=root
@@ -28,6 +27,7 @@ MUNVERSE_ADMIN_PASSWORD=password1
 MUNVERSE_ADMIN_URL=/media/profile/admin.png
 EOF
 ```
+More about the environment variables can be found in [Using the official image](https://github.com/VITCMUN/munverse/wiki/Using-the-official-image)
 
 3. Start the containers
 ```sh

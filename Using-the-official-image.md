@@ -11,7 +11,7 @@ It uses a MongoDB database. Additionally, the development config consists of mon
 
 For production, run using `docker-compose up` and visit `http://localhost`.
 
-For development, run using `docker-compose up -f docker-compose.yaml -f docker-compose.dev.yaml up`
+For development, run using `docker-compose up -f docker-compose.yaml -f docker-compose.dev.yaml up` and visit `http://localhost` for webapp and `http://localhost:8081` for mongo-express.
 
 ## Environment variables
 This image uses several environment variables to configure the web app. They should be kept in the `.env` file.

@@ -7,7 +7,7 @@ This image should be used with a [docker-compose](https://github.com/docker/comp
 - Official [docker-compose.yaml](https://github.com/VITCMUN/munverse/blob/master/docker-compose.yaml) to use in production.
 - Official [docker-compose.dev.yaml](https://github.com/VITCMUN/munverse/blob/master/docker-compose.dev.yaml) to use in development.
 
-It uses a MongoDB database. Additionally, the development config consists of a mongo-express, a UI for the mongo server.
+It uses a MongoDB database. Additionally, the development config consists of mongo-express, a UI for the mongo server.
 
 For production, run using `docker-compose up` and visit `http://localhost`.
 

@@ -8,3 +8,4 @@ Wanna join in for the development?
 - Refer to the [coding standards](https://github.com/VITCMUN/munverse/wiki/Coding-Standards) we follow.
 - Refer to our [design standards](https://github.com/VITCMUN/munverse/wiki/Design-Standards).
 - Look at how we handle data with our [data models](https://github.com/VITCMUN/munverse/wiki/Data-Models).
+- Getting started with development [getting started: developers](https://github.com/VITCMUN/munverse/wiki/Getting-Started:-Developers)

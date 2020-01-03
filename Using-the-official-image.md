@@ -2,7 +2,14 @@ The docker image is located at https://hub.docker.com/r/vitcmun/munverse
 
 ## How to use this image
 
-This image should be used with a [docker-compose](https://github.com/docker/compose) script. In the same directory as the compose script, there should be a `media` directory to hold profile pictures and logos for the event and council. The structure should be:
+This image should be used with a [docker-compose](https://github.com/docker/compose) script.
+
+- Official [docker-compose.yaml](https://github.com/VITCMUN/munverse/blob/master/docker-compose.yaml) to use in production.
+- Official [docker-compose.dev.yaml](https://github.com/VITCMUN/munverse/blob/master/docker-compose.dev.yaml) to use in development.
+
+It uses a MongoDB database. Additionally, the development config consists of mongo-express, a UI for the mongo server.
+
+In the same directory as the compose script, there should be a `media` directory to hold profile pictures and logos for the event and council. The structure should be:
 ```
 media/
 ├── profiles/
@@ -13,11 +20,6 @@ media/
 ├── council/
 │   └── example_council_logo.png
 ```
-
-- Official [docker-compose.yaml](https://github.com/VITCMUN/munverse/blob/master/docker-compose.yaml) to use in production.
-- Official [docker-compose.dev.yaml](https://github.com/VITCMUN/munverse/blob/master/docker-compose.dev.yaml) to use in development.
-
-It uses a MongoDB database. Additionally, the development config consists of mongo-express, a UI for the mongo server.
 
 For production, run using `docker-compose up` and visit `http://localhost`.
 

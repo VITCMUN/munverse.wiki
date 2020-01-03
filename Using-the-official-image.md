@@ -2,7 +2,17 @@ The docker image is located at https://hub.docker.com/r/vitcmun/munverse
 
 ## How to use this image
 
-This image should be used with a [docker-compose](https://github.com/docker/compose) script.
+This image should be used with a [docker-compose](https://github.com/docker/compose) script. In the same directory as the compose script, there should be a `media` directory to hold profile pictures and logos for the event and council. The structure should be:
+```
+media/
+├── profiles/
+│   ├── user1.png
+│   └── user2.png
+├── event/
+│   └── example_event_logo.png
+├── council/
+│   └── example_council_logo.png
+```
 
 - Official [docker-compose.yaml](https://github.com/VITCMUN/munverse/blob/master/docker-compose.yaml) to use in production.
 - Official [docker-compose.dev.yaml](https://github.com/VITCMUN/munverse/blob/master/docker-compose.dev.yaml) to use in development.

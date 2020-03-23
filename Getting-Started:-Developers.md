@@ -9,8 +9,6 @@ $ cd munverse
 ```sh
 $ touch .env
 $ cat <<EOF >> .env
-NODE_ENV=development
-
 MONGO_USERNAME=root
 MONGO_PASSWORD=password
 MONGO_DB=munverse
